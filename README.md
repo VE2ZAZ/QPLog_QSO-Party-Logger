@@ -14,7 +14,7 @@ La fonction d'Historique des Stations permet d'économiser la saisie de la zone 
 
 Un fois le contest terminé, QPLog peut produire un fichier de format Cabrillo, que le participant soumet à l’organisation du contest pour officialiser sa participation et fournir la liste des QSOs.
 
-QPLog est disponible en versions pré-compilées pour Windows 32/64 bits (7, 8, 10, 11) et Ubuntu Linux (Ubuntu 22.xx, 24.xx). La version Linux pourrait aussi fonctionner sur d’autres distributions; elle a entre autres été vérifiée sur Arch Linux xxxx). Certains pilotes pourraient cependant être requis.
+QPLog est disponible en versions pré-compilées pour Windows 32/64 bits (7, 8, 10, 11) et Ubuntu Linux (Ubuntu 22.xx, 24.xx, et 26.xx). La version Linux pourrait aussi fonctionner sur d’autres distributions; elle a entre autres été vérifiée sur Arch Linux xxxx). Certains pilotes pourraient cependant être requis.
 
 Pour plus d'information sur ce logiciel, veuillez consulter le ![Fichier d'Aide](Help/Aide.pdf).
 
@@ -29,6 +29,6 @@ Control of a WinKeyer3 CW or the DTR/RTS line of an external serial port is offe
 The Call History Lookup saves you from having to enter the zone for a QSO with stations known to have previously participated in the QSO Party. As such, it also provides a certain level of confirmation regarding the information entered during the QSO. 
 Once the contest is over, QPLog can produce a Cabrillo format file, which the participant submits to the contest organization to formalize their participation and provide the list of QSOs.
 
-QPLog is available in pre-compiled versions for Windows 32/64 bits (7, 8, 10, 11) and Ubuntu Linux (Ubuntu 22.xx, 24.xx). The Linux version may also work on other distributions; it has been verified to run, for example, on Arch Linux. However, certain drivers may be required.
+QPLog is available in pre-compiled versions for Windows 32/64 bits (7, 8, 10, 11) and Ubuntu Linux (Ubuntu 22.xx, 24.xx, and 26.xx). The Linux version may also work on other distributions; it has been verified to run, for example, on Arch Linux. However, certain drivers may be required.
 
 For more details on this software, please consult the ![Help File](Help/Help.pdf).
